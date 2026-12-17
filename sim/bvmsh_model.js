@@ -10,7 +10,7 @@ const M = (() => {
   const tnkPass = (s, tk) => s >= 0 && s < NSTEP && tk >= T_U_MIN[s] && tk <= T_U_MAX[s];
   const T_T_MIN = [3.6, 10.0, 20.0, 43.0, 54.0, 158.0];
   const T_T_MAX = [10.0, 30.0, 59.0, 106.0, 161.0, 496.0];
-  const C_NOM = 24e-6, K_NOM = 0.5, T_REF_LO = 15, T_REF_HI = 25, T_LIM_LO = -50, T_LIM_HI = 60, U_TOL = 0.10;
+  const C_NOM = 25e-6, K_NOM = 0.5, T_REF_LO = 15, T_REF_HI = 25, T_LIM_LO = -50, T_LIM_HI = 60, U_TOL = 0.10;
   const R_LEAK = 20e6;
   const LN2 = Math.log(2);
   const tauNom = s => 0.5 * (T_NOM_MIN[s] + T_NOM_MAX[s]) / LN2;

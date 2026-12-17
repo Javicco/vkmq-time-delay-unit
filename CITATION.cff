@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "VKMQ: diverse two-channel embedded time-delay unit for railway relay interlocking"
-version: 1.0.0
+version: 1.0.1
 license: MIT
 authors:
   - family-names: Azizov
@@ -14,4 +14,8 @@ authors:
     affiliation: "Tashkent State Transport University"
   - family-names: Kudratov
     given-names: Javohir
+    orcid: "https://orcid.org/0009-0005-3573-9811"
     affiliation: "Tashkent State Transport University"
+  - family-names: Iusupov
+    given-names: Ruslan
+    affiliation: "Volga State Transport University"

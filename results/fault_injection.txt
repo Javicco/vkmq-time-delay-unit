@@ -1,0 +1,20 @@
+# name | step | onset_ms | A code | B code | t_fault_ms | latency_ms | relay ever | t_relay_off | relay at end
+A halted while counting|3|3000|E00|E04|3103|103|0|-1|0
+A halted with output on (PWM runs)|3|61000|E00|E04|61103|103|1|61104|0
+A clock +30 %|3|0|E03|E03|1150|1150|0|-1|0
+B refuses grant|3|0|E05|E05|61940|61940|0|-1|0
+VT1 short|3|0|E06|E06|59999|59999|0|-1|0
+Relay coil open|3|0|E06|E06|59999|59999|0|-1|0
+Coil opens with output on|3|61000|E07|E07|61021|21|1|61001|0
+EN_B line open|3|0|E06|E06|59999|59999|0|-1|0
+VT2 short|3|0|E01|E01|1188|1188|1|1189|0
+B input line J73 open|3|0|E02|E02|165|165|0|-1|0
+Supply 30 V|3|0|E08|E08|50|50|0|-1|0
+Supply 9.5 V|3|0|E08|E08|50|50|0|-1|0
+Step I, jumper to 73 open|0|0|E02|E02|161|161|0|-1|0
+B halted|3|3000|E04|E04|3087|87|0|-1|0
+UART cut|3|3000|E04|E04|3084|84|0|-1|0
+UART bit errors 5 %|3|0|E04|E04|1260|1260|0|-1|0
+Current sense stuck at 45 mA|3|0|E01|E01|10|10|0|-1|0
+Current sense stuck + VT1 short|3|0|E01|E01|10|10|0|-1|0
+Current sense stuck + VT2 short|3|0|E01|E01|10|10|0|-1|0
